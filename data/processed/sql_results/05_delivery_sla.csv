@@ -1,0 +1,6 @@
+delivery_status,order_count,avg_review_score,pct_of_orders
+Late (4-7 days),2589,4.13,28.33
+Slightly Late (1-3 days),1984,4.12,21.71
+Early,1972,4.1,21.58
+On Time,650,4.06,7.11
+Very Late (7+ days),1945,4.05,21.28
